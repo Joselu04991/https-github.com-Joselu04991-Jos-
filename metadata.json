@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS Football",
+  "description": "Professional real-time football platform powered by API-Football and JARVIS AI Analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
